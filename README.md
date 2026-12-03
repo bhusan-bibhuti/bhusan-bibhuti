@@ -1,3 +1,4 @@
+<img width="2400" height="840" alt="image" src="https://github.com/user-attachments/assets/f31f4350-cbda-40e4-8cab-621205c79810" />
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" shape-rendering="crispEdges">
 <style>.s{animation:t 3s ease-in-out infinite}@keyframes t{50%{opacity:.15}}.f{animation:k .6s steps(2) infinite}@keyframes k{50%{opacity:.55}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}text{font-family:Consolas,Menlo,monospace;font-weight:700}</style>
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0b24"/><stop offset="1" stop-color="#3b1d5e"/></linearGradient></defs>
